@@ -32,7 +32,6 @@ I'm **Muhammad Mateen** from Pakistan 🇵🇰. I build **intelligent AI solutio
 <td width="50%" valign="top">
 
 ### 🎯 Looking For
-- 💼 Internships in AI / ML / Full-Stack
 - 🤝 Freelance projects and collaborations
 - 🌍 Remote-friendly opportunities
 
