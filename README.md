@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:1E3A5F,100:2E86DE&height=260&section=header&text=Muhammad%20Mateen&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Game%20Developer&descSize=18&descAlignY=60" width="100%" />
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&pause=1200&color=2E86DE&center=true&vCenter=true&width=700&height=50&lines=Building+intelligent+AI+solutions;Machine+Learning+%7C+Deep+Learning+%7C+Computer+Vision;FastAPI+%2B+Next.js+%2B+Supabase;Open+to+internships+%26+freelance+work" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&pause=1200&color=2E86DE&center=true&vCenter=true&width=700&height=50&lines=Building+intelligent+AI+solutions;Machine+Learning+%7C+Deep+Learning+%7C+Computer+Vision;FastAPI+%2B+Next.js+%2B+Supabase;Open+to+full-time+AI+%26+Full-Stack+roles" alt="Typing SVG" />
 
 <br/>
 
@@ -131,7 +131,7 @@ I'm **Muhammad Mateen** from Pakistan 🇵🇰. I build **intelligent AI solutio
 
 <div align="center">
 
-I'm open to **internships, freelance work, and collaborations**. Message me anytime.
+I'm open to **full-time AI / ML / Full-Stack roles** and select freelance projects. Let's build something great together.
 
 <a href="mailto:smateen934@gmail.com"><img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/muhammad-mateen-dev/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
