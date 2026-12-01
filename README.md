@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=250&section=header&text=Muhammad%20Mateen&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=AI%20Engineer%20in%20Training%20%7C%20Full-Stack%20Developer%20%7C%20Founder%20@%20MateenX-Studio&descSize=18&descAlignY=60" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=250&section=header&text=Muhammad%20Mateen&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=AI%20Engineer%20%7C%20Full-Stack%20Developer&descSize=20&descAlignY=60" />
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=26&pause=1000&color=2E86DE&center=true&vCenter=true&width=900&height=80&lines=Hi+there%2C+I'm+Muhammad+Mateen+%F0%9F%91%8B;BS+Artificial+Intelligence+Student+%F0%9F%8E%93;AI+%2B+Full-Stack+Developer+%F0%9F%92%BB;Building+AI+Wellness+Products+%F0%9F%A4%96;Learning+ML+%7C+Deep+Learning+%7C+Computer+Vision+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=26&pause=1000&color=2E86DE&center=true&vCenter=true&width=900&height=80&lines=Hi+there%2C+I'm+Muhammad+Mateen+%F0%9F%91%8B;AI+%26+Full-Stack+Developer+%F0%9F%92%BB;Building+AI+Wellness+Products+%F0%9F%A4%96;Machine+Learning+%7C+Deep+Learning+%7C+Computer+Vision+%F0%9F%9A%80" alt="Typing SVG" />
 
 <br/>
 
@@ -11,7 +11,7 @@
   <a href="https://github.com/YOUR_USERNAME?tab=followers">
     <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=for-the-badge&color=f39c12&labelColor=1e3a5f" alt="Followers" />
   </a>
-  <a href="https://YOUR_PORTFOLIO">
+  <a href="https://mateen-portfolio-six.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Live-2E86DE?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 </p>
@@ -30,7 +30,6 @@
 class MuhammadMateen:
     name = "Muhammad Mateen"
     education = "BS Artificial Intelligence (6th Semester)"
-    studio = "MateenX-Studio (Founder)"
     location = "Pakistan 🇵🇰"
 
     focus = ["Machine Learning", "Deep Learning", "Computer Vision", "AI Products"]
@@ -49,8 +48,7 @@ class MuhammadMateen:
 
 ### 💼 What I'm Doing
 
-- 🎓 **BS Artificial Intelligence** student, building practical skills in ML, Deep Learning, and Computer Vision
-- 🏢 **Founder** of **MateenX-Studio**, where I build AI-powered products end to end
+- 🎓 Pursuing **BS Artificial Intelligence**, building practical skills in ML, Deep Learning, and Computer Vision
 - 🧠 Building **MindPath AI**: a bilingual (English/Urdu) AI wellness-coaching platform with a safety-first design
 - 🌐 Full-stack background: I take products from model and backend to web and mobile
 - 📫 Open to **internships, freelance projects, and collaborations**: YOUR_EMAIL
@@ -145,27 +143,16 @@ class MuhammadMateen:
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&title_color=2E86DE&icon_color=F39C12&rank_icon=github"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&title_color=2E86DE"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&title_color=2E86DE&icon_color=F39C12&rank_icon=github" alt="GitHub Stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&title_color=2E86DE" alt="Top Languages" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&stroke=2E86DE&ring=F39C12&fire=F39C12"/>
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&stroke=2E86DE&ring=F39C12&fire=F39C12" alt="GitHub Streak" />
 
-</div>
+<br/>
 
----
-
-## 🚀 Services (MateenX-Studio)
-
-<div align="center">
-
-| 🎯 Service | 💡 What I Deliver |
-|-----------|-------------------|
-| 🤖 **AI-Powered Apps** | Chatbots, RAG systems, and voice features with LLM APIs |
-| 🌐 **Web Applications** | Full-stack apps with Next.js, TypeScript, and FastAPI |
-| ⚙️ **Backend & APIs** | Secure REST APIs with auth, databases, and admin tools |
-| 🚀 **MVP Development** | Taking an idea from 0 to a working product |
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=tokyonight" alt="Profile Details" />
 
 </div>
 
@@ -175,8 +162,8 @@ class MuhammadMateen:
 
 <div align="center">
 
-<a href="https://YOUR_PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://mateen-portfolio-six.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/muhammad-mateen-dev/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
@@ -188,13 +175,13 @@ class MuhammadMateen:
 
 <br/>
 
-**Roles:** AI Engineer, Machine Learning Engineer, Full Stack Developer, Python Developer, FastAPI Developer, Next.js Developer, AI Student Pakistan
+**Roles:** AI Engineer, Machine Learning Engineer, Full Stack Developer, Python Developer, FastAPI Developer, Next.js Developer
 
 **Tech:** Python, FastAPI, Next.js, React, TypeScript, Tailwind CSS, Supabase, PostgreSQL, ChromaDB, RAG, LLM, Groq, Whisper, Gemini, Machine Learning, Deep Learning, Computer Vision
 
 **Location:** Pakistan, Remote Developer Pakistan, Pakistani AI Developer
 
-**Studio:** MateenX-Studio, MindPath AI
+**Project:** MindPath AI
 
 </details>
 
@@ -206,6 +193,6 @@ class MuhammadMateen:
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=footer&text=Thanks%20for%20visiting!&fontColor=ffffff&fontSize=30&animation=twinkling" />
 
-*AI + Full-Stack | Founder @ MateenX-Studio | Proudly Coding from Pakistan 🇵🇰*
+*AI + Full-Stack Developer | Proudly Coding from Pakistan 🇵🇰*
 
 </div>
