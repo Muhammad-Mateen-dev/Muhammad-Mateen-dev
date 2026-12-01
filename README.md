@@ -1,72 +1,211 @@
-<h1 align="center">Hi, I'm [Your Name] 👋</h1>
-<h3 align="center">AI/ML Engineer in Training | Deep Learning • Computer Vision • Full-Stack Web</h3>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=250&section=header&text=Muhammad%20Mateen&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=AI%20Engineer%20in%20Training%20%7C%20Full-Stack%20Developer%20%7C%20Founder%20@%20MateenX-Studio&descSize=18&descAlignY=60" />
+
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=26&pause=1000&color=2E86DE&center=true&vCenter=true&width=900&height=80&lines=Hi+there%2C+I'm+Muhammad+Mateen+%F0%9F%91%8B;BS+Artificial+Intelligence+Student+%F0%9F%8E%93;AI+%2B+Full-Stack+Developer+%F0%9F%92%BB;Building+AI+Wellness+Products+%F0%9F%A4%96;Learning+ML+%7C+Deep+Learning+%7C+Computer+Vision+%F0%9F%9A%80" alt="Typing SVG" />
+
+<br/>
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://YOUR_PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=blue" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=2e86de&style=for-the-badge" alt="Profile views" />
+  <a href="https://github.com/YOUR_USERNAME?tab=followers">
+    <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=for-the-badge&color=f39c12&labelColor=1e3a5f" alt="Followers" />
+  </a>
+  <a href="https://YOUR_PORTFOLIO">
+    <img src="https://img.shields.io/badge/Portfolio-Live-2E86DE?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
 </p>
+
+<a href="mailto:YOUR_EMAIL">
+  <img src="https://img.shields.io/badge/🚀_Open_to_Internships_%26_Freelance-AI%20%7C%20Web%20%7C%20Full--Stack-2E86DE?style=for-the-badge&labelColor=1e3a5f" alt="Open to work" />
+</a>
+
+</div>
 
 ---
 
-## 🧑‍💻 About Me
+## 🎯 About Me
 
-BS Artificial Intelligence student (6th semester) from Pakistan, focused on **Machine Learning, Deep Learning, and Computer Vision**, with a strong web development background. I build practical AI products end to end: model, backend, and frontend.
+```python
+class MuhammadMateen:
+    name = "Muhammad Mateen"
+    education = "BS Artificial Intelligence (6th Semester)"
+    studio = "MateenX-Studio (Founder)"
+    location = "Pakistan 🇵🇰"
 
-- 🚀 Building **MindPath AI**, an AI-powered wellness-coaching app (backend + web + React Native) at **MateenX-Studio**
-- 📚 Currently learning: Deep Learning, Computer Vision, MLOps
-- 🎯 Goal: AI/ML engineering roles and open-source contributions
-- 📫 Open to internships, freelance work, and collaborations
+    focus = ["Machine Learning", "Deep Learning", "Computer Vision", "AI Products"]
 
-## 🛠️ Tech Stack
+    tech_stack = {
+        "ai_backend": ["Python", "FastAPI", "Groq LLMs", "Whisper (STT)", "RAG", "Gemini Embeddings"],
+        "frontend":   ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+        "database":   ["Supabase", "PostgreSQL", "ChromaDB"],
+        "mobile":     ["React Native (in progress)"],
+    }
 
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+    currently_learning = ["Deep Learning", "Computer Vision", "MLOps"]
+    languages = ["English", "Urdu"]
+    open_to_work = True
+```
 
-**AI / ML**
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+### 💼 What I'm Doing
 
-**Web / Backend**
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
-
-**Tools**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-
-## 📌 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**MindPath AI**](https://github.com/YOUR_USERNAME/REPO) | AI wellness-coaching platform with personalized guidance | Node.js, React, React Native |
-| [**Project 2**](https://github.com/YOUR_USERNAME/REPO) | One-line description | Python, PyTorch |
-| [**Project 3**](https://github.com/YOUR_USERNAME/REPO) | One-line description | OpenCV, Python |
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
-</p>
+- 🎓 **BS Artificial Intelligence** student, building practical skills in ML, Deep Learning, and Computer Vision
+- 🏢 **Founder** of **MateenX-Studio**, where I build AI-powered products end to end
+- 🧠 Building **MindPath AI**: a bilingual (English/Urdu) AI wellness-coaching platform with a safety-first design
+- 🌐 Full-stack background: I take products from model and backend to web and mobile
+- 📫 Open to **internships, freelance projects, and collaborations**: YOUR_EMAIL
 
 ---
 
-<p align="center">
-  <i>"Learning in public, building in production."</i><br>
-  ⭐ If you like my work, consider following or starring a repo!
-</p>
+## ⭐ Featured Project: MindPath AI
+
+<div align="center">
+
+<a href="https://github.com/MateenX-Studio/mindpath-backend">
+  <img src="https://img.shields.io/badge/📂_Backend-Repo-2E86DE?style=for-the-badge&logo=github&logoColor=white" alt="Backend Repo" />
+</a>
+<a href="https://github.com/MateenX-Studio/mindpath-web">
+  <img src="https://img.shields.io/badge/📂_Web-Repo-F39C12?style=for-the-badge&logo=github&logoColor=white" alt="Web Repo" />
+</a>
+
+</div>
+
+> **A safety-first AI wellness-coaching app** with English and Urdu support, voice input, mood tracking, and a multi-layer safety pipeline.
+
+| 🧩 | Details |
+|----|---------|
+| 🎯 **What it does** | AI wellness coaching with chat history, mood tracking, and voice messages |
+| 🛡️ **Safety** | Risk classification, keyword fail-safes, prompt-injection blocking, scope checks, and output validation before every reply |
+| 🧠 **AI** | Groq-hosted LLM, Whisper speech-to-text, RAG with Gemini embeddings over a curated knowledge base |
+| 🌍 **Multilingual** | Full English/Urdu UI with RTL support; replies in English, Urdu, and Roman Urdu |
+| 🔐 **Engineering** | Supabase auth with JWT refresh, consent flow, OTP password reset, admin dashboard, data export/delete |
+| 🛠️ **Stack** | FastAPI · Supabase · Groq · Next.js · TypeScript · Tailwind CSS · React Native (next) |
+
+<div align="center">
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logoColor=white)
+
+</div>
+
+---
+
+## 🛠️ Tech Arsenal
+
+<div align="center">
+
+### 🐍 Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### 🤖 AI & Backend
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Gemini_Embeddings-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+
+### 🌐 Frontend & Mobile
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+### 🗄️ Database & Cloud
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+### 🧰 Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+</div>
+
+---
+
+## 📚 Currently Learning
+
+| Area | Focus |
+|------|-------|
+| 🧠 **Machine Learning** | Core algorithms, model evaluation, scikit-learn |
+| 🔬 **Deep Learning** | Neural networks, PyTorch |
+| 👁️ **Computer Vision** | OpenCV, CNNs, object detection |
+| ⚙️ **MLOps** | Deploying and serving models in production |
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&title_color=2E86DE&icon_color=F39C12&rank_icon=github"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&title_color=2E86DE"/>
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&stroke=2E86DE&ring=F39C12&fire=F39C12"/>
+
+</div>
+
+---
+
+## 🚀 Services (MateenX-Studio)
+
+<div align="center">
+
+| 🎯 Service | 💡 What I Deliver |
+|-----------|-------------------|
+| 🤖 **AI-Powered Apps** | Chatbots, RAG systems, and voice features with LLM APIs |
+| 🌐 **Web Applications** | Full-stack apps with Next.js, TypeScript, and FastAPI |
+| ⚙️ **Backend & APIs** | Secure REST APIs with auth, databases, and admin tools |
+| 🚀 **MVP Development** | Taking an idea from 0 to a working product |
+
+</div>
+
+---
+
+## 🌐 Let's Connect
+
+<div align="center">
+
+<a href="https://YOUR_PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+</div>
+
+---
+
+<details>
+<summary>🔍 Keywords</summary>
+
+<br/>
+
+**Roles:** AI Engineer, Machine Learning Engineer, Full Stack Developer, Python Developer, FastAPI Developer, Next.js Developer, AI Student Pakistan
+
+**Tech:** Python, FastAPI, Next.js, React, TypeScript, Tailwind CSS, Supabase, PostgreSQL, ChromaDB, RAG, LLM, Groq, Whisper, Gemini, Machine Learning, Deep Learning, Computer Vision
+
+**Location:** Pakistan, Remote Developer Pakistan, Pakistani AI Developer
+
+**Studio:** MateenX-Studio, MindPath AI
+
+</details>
+
+---
+
+<div align="center">
+
+**⭐ If you like my work, consider starring my repositories! ⭐**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=footer&text=Thanks%20for%20visiting!&fontColor=ffffff&fontSize=30&animation=twinkling" />
+
+*AI + Full-Stack | Founder @ MateenX-Studio | Proudly Coding from Pakistan 🇵🇰*
+
+</div>
